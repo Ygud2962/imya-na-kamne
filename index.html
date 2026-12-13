@@ -44,29 +44,16 @@ html:not(.enhanced) .chapter-nav[hidden]{display:flex!important}html:not(.enhanc
  .enhanced .chapter.is-active .article,.enhanced .chapter.is-active .section-actions{animation:exhibit-rise .65s .09s var(--ease) both}
  .enhanced .intro.is-active .map-item{animation:exhibit-rise .6s var(--delay,.16s) var(--ease) both}
  .map-item:nth-child(2){--delay:.21s}.map-item:nth-child(3){--delay:.26s}.map-item:nth-child(4){--delay:.31s}.map-item:nth-child(5){--delay:.36s}
- .chapter-nav a,.action,.map-item,.archive-close{transition:background-color .24s,border-color .24s,color .24s,box-shadow .24s,transform .24s var(--ease)}
+ .chapter-nav a,.action,.map-item{transition:background-color .24s,border-color .24s,color .24s,box-shadow .24s,transform .24s var(--ease)}
  .map-item:hover,.map-item:focus-visible,.action:hover{transform:translateY(-2px)}
  .chapter-nav a[aria-current="page"]{animation:exhibit-tab .55s var(--ease)}
  .chapter details[open]>p{animation:exhibit-rise .32s var(--ease) both}
- .archive-viewer[open]{animation:exhibit-object .38s var(--ease) both}
- .archive-viewer[open]::backdrop{animation:exhibit-dim .3s ease both}
 }
 @keyframes exhibit-light{0%{background-position:100% 0;opacity:0}20%{opacity:.68}85%,100%{background-position:0 0;opacity:0}}
 @keyframes exhibit-camera{from{transform:scale(1.072) translate(-.5%,.2%);filter:brightness(.89)}to{transform:none;filter:none}}
 @keyframes exhibit-rise{from{opacity:.20;transform:translateY(12px)}to{opacity:1;transform:none}}
 @keyframes exhibit-object{from{opacity:.24;transform:translateY(15px) scale(.984)}to{opacity:1;transform:none}}
 @keyframes exhibit-tab{from{box-shadow:inset 0 -3px #ffce90,0 0 18px #f7bb783c}to{box-shadow:inset 0 -1px #a07d54}}
-@keyframes exhibit-dim{from{opacity:0}to{opacity:1}}
-.archive-viewer{width:min(900px,calc(100% - 26px));max-height:calc(100dvh - 25px);padding:0;border:1px solid #a58660;background:#24231f;color:var(--white);box-shadow:0 24px 80px #080807e0}
-.archive-viewer::backdrop{background:#101010d9}
-.archive-viewer-head{padding:clamp(12px,2.6vw,24px);display:flex;gap:15px;align-items:flex-start;justify-content:space-between;border-bottom:1px solid #8f7150}
-.archive-viewer h2{font:clamp(1.35rem,4vw,2.3rem)/1.12 var(--serif)}
-.archive-viewer-head p{margin-top:.3em;color:var(--sub);font-size:.9rem}
-.archive-close{font:inherit;cursor:pointer;border:1px solid #a58e71;color:var(--white);background:#38332b;padding:.38em .7em;min-height:44px}
-.archive-close:hover{background:#524433}
-.archive-viewer iframe{display:block;width:100%;height:clamp(190px,59dvh,650px);border:0;background:#191917}
-.archive-viewer-foot{padding:10px clamp(12px,2.6vw,24px);font-size:.92rem}
-.archive-viewer-foot a{color:#ffd09b}
 .proof .archive-inline{display:inline-flex;align-items:center;min-height:44px;font-weight:750}
 </style></head>
 <body><a href="#main" class="skip">К содержанию</a><div class="shell">
@@ -82,14 +69,14 @@ html:not(.enhanced) .chapter-nav[hidden]{display:flex!important}html:not(.enhanc
 <h2 id="story-title" tabindex="-1">Игорь<br>Анисенко</h2>
 <p class="lead">Учился в Хойниках. Служил санинструктором. Школьный музей хранил его письма.</p>
 <p>Это история человека, которую сохранили районная хроника, документы о наградах и память его города.</p>
-<a class="text-link" href="#chapters">Перейти к главам</a></header><aside class="archive-object"><span class="archive-edge" aria-hidden="true"></span><p class="eyebrow">Архивная запись · с. 367</p><p class="archive-title">Памяць</p><p class="archive-caption">Хойникская районная хроника. Биография и подлинный портрет Игоря Анисенко.</p><a class="action primary" data-archive-open href="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/view#page=185" target="_blank" rel="noopener noreferrer">Открыть портрет в хронике</a></aside></div>
+<a class="text-link" href="#chapters">Перейти к главам</a></header><aside class="archive-object"><span class="archive-edge" aria-hidden="true"></span><p class="eyebrow">Архивная запись · с. 367</p><p class="archive-title">Памяць</p><p class="archive-caption">Хойникская районная хроника. Биография и подлинный портрет Игоря Анисенко на странице 367 книги (185 в PDF).</p><a class="action primary" href="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/view#page=185" target="_blank" rel="noopener noreferrer">Открыть портрет в хронике</a></aside></div>
 <nav class="chapter-map" id="chapters" aria-label="Карта глав" tabindex="-1"><h3>Главы истории</h3><div class="map-grid"><a class="map-item" href="#school" data-route="school"><span>Школьные годы</span><small>Школа № 1 в Хойниках</small></a><a class="map-item" href="#service" data-route="service"><span>Служба</span><small>Работа санинструктора</small></a><a class="map-item" href="#award" data-route="award"><span>Награды</span><small>Орден и памятная медаль</small></a><a class="map-item" href="#memory" data-route="memory"><span>Память</span><small>Школьный музей и город</small></a><a class="map-item" href="#sources" data-route="sources"><span>Источники</span><small>Что известно и что не установлено</small></a></div></nav>
 </section>
 <nav class="chapter-nav" id="chapter-nav" aria-label="Разделы выставки" hidden><a href="#story" data-route="story">Вступление</a><a href="#school" data-route="school">Школьные годы</a><a href="#service" data-route="service">Служба</a><a href="#award" data-route="award">Награды</a><a href="#memory" data-route="memory">Память</a><a href="#sources" data-route="sources">Источники</a></nav>
 <article class="screen chapter" id="school" data-screen="school" aria-labelledby="heading-school"><header class="chapter-head"><p class="eyebrow">Хойники <span>·</span> Школьные годы</p><h2 id="heading-school" tabindex="-1">Сначала была школа</h2></header><div class="chapter-grid"><div class="article">
  <p class="lead">По хойникской хронике «Памяць», Игорь Анисенко окончил среднюю школу № 1 в 1979 году.</p>
  <p>После школы он учился на шахтёра в Донецкой области. Эти две строки хроники рассказывают о его жизни до призыва.</p>
- <details><summary>Откуда взята дата?</summary><p>1979-й указан в районной хронике. На обложке он подписан как год окончания школы по этому источнику, а не как независимо подтверждённая дата.</p></details></div><div class="aside"><div class="folio"><span>По районной хронике</span><strong>1979</strong><p>Год окончания школы</p></div><aside class="proof"><h3>Запись о школьных годах</h3><a href="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/view#page=185" target="_blank" rel="noopener noreferrer">Хойникская хроника «Памяць», с. 367</a><a class="archive-inline" data-archive-open href="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/view#page=185" target="_blank" rel="noopener noreferrer">Посмотреть архивный портрет</a></aside></div></div><nav class="section-actions" aria-label="Порядок глав"><a class="action" href="#story">К вступлению</a><a class="action primary" href="#service">Служба</a></nav></article><article class="screen chapter" id="service" data-screen="service" aria-labelledby="heading-service"><header class="chapter-head"><p class="eyebrow">Афганистан <span>·</span> Служба</p><h2 id="heading-service" tabindex="-1">Санинструктор роты</h2></header><div class="chapter-grid"><div class="article">
+ <details><summary>Откуда взята дата?</summary><p>1979-й указан в районной хронике. На обложке он подписан как год окончания школы по этому источнику, а не как независимо подтверждённая дата.</p></details></div><div class="aside"><div class="folio"><span>По районной хронике</span><strong>1979</strong><p>Год окончания школы</p></div><aside class="proof"><h3>Запись о школьных годах</h3><a href="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/view#page=185" target="_blank" rel="noopener noreferrer">Хойникская хроника «Памяць», с. 367</a><a class="archive-inline" href="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/view#page=185" target="_blank" rel="noopener noreferrer">Посмотреть архивный портрет</a></aside></div></div><nav class="section-actions" aria-label="Порядок глав"><a class="action" href="#story">К вступлению</a><a class="action primary" href="#service">Служба</a></nav></article><article class="screen chapter" id="service" data-screen="service" aria-labelledby="heading-service"><header class="chapter-head"><p class="eyebrow">Афганистан <span>·</span> Служба</p><h2 id="heading-service" tabindex="-1">Санинструктор роты</h2></header><div class="chapter-grid"><div class="article">
  <p class="lead">В 1980 году Игоря призвали в Советскую армию. В Афганистане он служил санинструктором роты.</p>
  <p>В обязанности санинструктора входила первая помощь раненым. Мемориальная справка сообщает, что Игорь помогал раненым товарищам.</p>
  <p>Игорь Анисенко погиб 19 июня 1982 года. Ему было двадцать лет.</p></div><div class="aside"><ol class="milestones"><li><strong>1980</strong><span>Призыв<small>По районной хронике</small></span></li><li><strong>1982</strong><span>Год гибели<small>Похоронен в Хойниках</small></span></li></ol><aside class="proof"><h3>Документы</h3><a href="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/view#page=185" target="_blank" rel="noopener noreferrer">Хойникская хроника «Памяць», с. 367</a><br><a href="https://www.afgan.ru/memorial/anisenko-is-afgan-.html" target="_blank" rel="noopener noreferrer">Открытая мемориальная справка</a></aside></div></div><nav class="section-actions" aria-label="Порядок глав"><a class="action" href="#school">Школьные годы</a><a class="action primary" href="#award">Награды</a></nav></article><article class="screen chapter" id="award" data-screen="award" aria-labelledby="heading-award"><header class="chapter-head"><p class="eyebrow">Документы <span>·</span> Награды</p><h2 id="heading-award" tabindex="-1">Две награды, два разных свидетельства</h2></header><div class="chapter-grid"><div class="article">
@@ -105,11 +92,6 @@ html:not(.enhanced) .chapter-nav[hidden]{display:flex!important}html:not(.enhanc
  <details><summary>Памятная медаль и каталог</summary><p>Опубликованный указ называет получателя памятной медали. Карточка РГБ подтверждает, что республиканская книга памяти была издана, но не раскрывает саму биографическую запись.</p><p><a href="https://pravo.levonevsky.org/bazaby09/sbor38/text38110.htm" target="_blank" rel="noopener noreferrer">Архивная публикация указа № 575</a> · <a href="https://search.rsl.ru/ru/record/01000600433" target="_blank" rel="noopener noreferrer">Издание в каталоге РГБ</a></p></details></div><div class="aside"><aside class="proof"><h3>Оригинал хроники</h3><p>Ищи напечатанный номер 367 справа внизу. В просмотрщике это страница 185.</p><a href="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/view#page=185" target="_blank" rel="noopener noreferrer">Хойникская хроника «Памяць», с. 367</a></aside></div></div><nav class="section-actions" aria-label="Порядок глав"><a class="action" href="#memory">Память</a><a class="action primary" href="#story">К карте глав</a></nav></article>
 </main>
 <footer class="site-footer"><span>Документальная выставка · Хойники</span><a href="#cover">К обложке</a></footer>
-<dialog class="archive-viewer" id="archive-viewer" aria-labelledby="archive-viewer-title">
-<header class="archive-viewer-head"><div><h2 id="archive-viewer-title">Портрет в хронике «Памяць»</h2><p>Страница 367 в книге · страница 185 в просмотрщике</p></div><form method="dialog"><button class="archive-close" autofocus>Закрыть</button></form></header>
-<iframe title="Оригинал хроники Хойникского района в Google Drive" referrerpolicy="no-referrer" data-src="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/preview?page=185#page=185"></iframe>
-<p class="archive-viewer-foot">Если открылась обложка книги, перейдите на страницу 185. <a href="https://drive.google.com/file/d/1FlCBqjtL3mKa6lHdK_jsnu3zdsMivBZi/view#page=185" target="_blank" rel="noopener noreferrer">Открыть оригинал в новой вкладке</a></p>
-</dialog>
 </div><script>'use strict';
 const screens=[...document.querySelectorAll('[data-screen]')];
 const keys=['school','service','award','memory','sources'];
@@ -118,18 +100,6 @@ const legacy={exhibit:'story',compare:'sources',portrait:'story',chapters:'story
 const nav=document.getElementById('chapter-nav');
 const known=()=>{const h=location.hash.slice(1);return routes.includes(h)?h:(Object.hasOwn(legacy,h)?legacy[h]:'cover');};
 let current='';
-const archive=document.getElementById('archive-viewer');
-const archiveFrame=archive.querySelector('iframe');
-let archiveTrigger=null;
-document.addEventListener('click',event=>{
- const a=event.target.closest('[data-archive-open]');
- if(!a||typeof archive.showModal!=='function'||event.defaultPrevented||event.button||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
- event.preventDefault();
- archiveTrigger=a;
- if(!archiveFrame.hasAttribute('src'))archiveFrame.src=archiveFrame.dataset.src;
- archive.showModal();
-});
-archive.addEventListener('close',()=>archiveTrigger?.focus({preventScroll:true}));
 function render({focus=false,section=false}={}){
  current=known();
  screens.forEach(el=>{const active=el.dataset.screen===current;el.hidden=!active;el.classList.toggle('is-active',active);});
@@ -144,6 +114,6 @@ document.documentElement.classList.add('enhanced');
 document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const k=a.hash.slice(1);if(!routes.includes(k)&&k!=='chapters')return;e.preventDefault();goto(k);});
 window.addEventListener('hashchange',()=>render({focus:true}));
 window.addEventListener('popstate',()=>{if(known()!==current||location.hash==='#chapters')render({focus:true});});
-document.addEventListener('keydown',e=>{if(archive.open||e.defaultPrevented||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;const target=e.target;if(target.closest?.('input,textarea,select,[contenteditable]'))return;if(e.key==='Escape'&&current!=='cover'){e.preventDefault();goto(current==='story'?'cover':'story');return;}const i=keys.indexOf(current);if(i<0)return;if(e.key==='ArrowLeft'){e.preventDefault();goto(keys[i-1]||'story');}if(e.key==='ArrowRight'){e.preventDefault();goto(keys[i+1]||'story');}});
+document.addEventListener('keydown',e=>{if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;const target=e.target;if(target.closest?.('input,textarea,select,[contenteditable]'))return;if(e.key==='Escape'&&current!=='cover'){e.preventDefault();goto(current==='story'?'cover':'story');return;}const i=keys.indexOf(current);if(i<0)return;if(e.key==='ArrowLeft'){e.preventDefault();goto(keys[i-1]||'story');}if(e.key==='ArrowRight'){e.preventDefault();goto(keys[i+1]||'story');}});
 render();
 </script></body></html>
